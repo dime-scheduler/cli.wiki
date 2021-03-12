@@ -1,5 +1,11 @@
 [Home](home)
 
-Commands
-- [Categories](categories)
-- [Resource live location](resource-live-location)
+[Commands](overview)
+
+- Indicators
+  - [Categories](categories)
+  - [Time Markers](time-markers)
+  - [Pins](pins)
+
+- Resources
+  - [Resource live location](resource-live-location)
