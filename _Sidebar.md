@@ -9,3 +9,5 @@
 
 - Resources
   - [Resource live location](resource-live-location)
+
+- [Appointments](appointments)
