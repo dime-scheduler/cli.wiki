@@ -11,3 +11,5 @@
   - [Resource live location](resource-live-location)
 
 - [Appointments](appointments)
+
+- [Transient messages](Transient-messages)
