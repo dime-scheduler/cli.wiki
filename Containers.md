@@ -11,22 +11,23 @@
 | User | The e-mail address of the forms account | -c | --user |
 | Password | The password of the forms account | -p | --password 
 | Name | The name of the category | -n  |  --name
-| HandleDate | The date of the container handle | -D | --date |
+| HandleDate | The date of the container handle | -d | --date |
 | HandleLocked | The status of the container handle | -l | --locked |
 
 ### Example
 
 ```cmd
-dimescheduler addCategory
+dimescheduler addContainer
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
--n Service order status
--h #32a852
+-n "Container 1"
+-d "2021-05-30T18:00"
+-l True
 ```
 
 ###
 
-## Removing categories
+## Removing containers
 
 🚧 Not available yet
