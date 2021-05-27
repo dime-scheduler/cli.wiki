@@ -10,8 +10,8 @@
 | Url | The full URI to Dime.Scheduler, e.g. https://www.mydimescheduler.io |-u | --URI |
 | User | The e-mail address of the forms account | -c | --user |
 | Password | The password of the forms account | -p | --password 
-| HandleDate | The date of the container handle | -a| --appointment |
-| HandleLocked | The status of the container handle | -o | --container |
+| Appointment | The appointment | -a | --appointment |
+| Container | The container name | -o | --container |
 
 ### Example
 
