@@ -25,11 +25,11 @@ The severity value expects an integer value:
 ### Example
 
 ```cmd
-dimescheduler addPin
+dimescheduler addTransientMessage
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
 -t Hello world
--s 2
+-s 4
 -a Admin
 ```
