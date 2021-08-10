@@ -1,5 +1,5 @@
 - [Home](home)
-- [Installation](installation)
+- [Installation](Installing-the-CLI)
 - [Commands](overview)
 
 - Indicators
