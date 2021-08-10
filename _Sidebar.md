@@ -1,6 +1,6 @@
-[Home](home)
-
-[Commands](overview)
+- [Home](home)
+- [Installation](installation)
+- [Commands](overview)
 
 - Indicators
   - [Categories](categories)
