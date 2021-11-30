@@ -8,7 +8,11 @@
   - [Pins](pins)
 
 - Resources
-  - [Resource live location](resource-live-location)
+  - [Live location](resource-live-location)
+  - [URI](resource-uri)
+  - [Filter Value](resource-filter-value)
+  - [Resource Capacity](resource-capacity)
+  - [Calendar](resource-calendar)
 
 - [Appointments](appointments)
 
