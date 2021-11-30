@@ -1,6 +1,5 @@
 - [Home](home)
 - [Installation](Installing-the-CLI)
-- [Commands](overview)
 
 - [Jobs](jobs)
 
