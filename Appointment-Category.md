@@ -10,7 +10,12 @@
 | User | The e-mail address of the forms account | -c | --user |
 | Password | The password of the forms account | -p | --password 
 | Action | Append or delete | -a to append / -d to delete | --append or --delete |
-
+| Source App| | | --sourceapp |
+| Source Type ||| --sourcetype|
+| Appointment ID |||  --appointmentid|
+|Category|||--category|
+|Appointment GUID |||--appointmentguid|
+|Sent From Back Office |||--sentfrombackoffice|
 ## Example
 
 ```cmd
