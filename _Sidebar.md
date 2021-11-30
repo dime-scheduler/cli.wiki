@@ -2,6 +2,14 @@
 - [Installation](Installing-the-CLI)
 - [Commands](overview)
 
+- [Jobs](jobs)
+
+- [Tasks](tasks)
+
+- Filters
+  - [Groups](filter-groups)
+  - [Values](filter-values)
+
 - Indicators
   - [Categories](categories)
   - [Time Markers](time-markers)
@@ -15,9 +23,20 @@
   - [Calendar](resource-calendar)
 
 - [Appointments](appointments)
+  - [Assignments](assignments)
+  - [Category](appointment-category)
+  - [Time Marker](appointment-time-marker)
+  - [Container](appointment-containers)
+  - [Content](appointment-content)
+  - [Locked](appointment-locked)
+  - [Importance](appointment-importance)
+  - [URI](appointment-uri)
+  - [Planning Quantity](appointment-planning-quantity)
 
 - [Transient messages](Transient-messages)
 
-- Containers
-  - [Containers](containers)
-  - [Appointment Containers](Appointment-Containers)
+- [Action URI](action-uri)
+
+- [Containers](containers)
+
+- [Notifications](notifications)
