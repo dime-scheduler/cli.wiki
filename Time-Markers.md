@@ -1,6 +1,6 @@
 ## Command 
 
-`addTimeMarker`
+`timemarker`
 
 ## Parameters
 
