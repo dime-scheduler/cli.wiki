@@ -1,9 +1,8 @@
-## Publishing transient messages
-### Command 
+## Command 
 
-`addTransientMessage`
+`transientMessage`
 
-### Parameters
+## Parameters
 
 | Name | Description |Short option | Long option
 | --- | --- | --- | --- |
@@ -22,10 +21,10 @@ The severity value expects an integer value:
 - Error (5)
 - Fatal (6)
 
-### Example
+## Example
 
 ```cmd
-dimescheduler addTransientMessage
+dimescheduler transientMessage
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
