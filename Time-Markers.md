@@ -25,9 +25,3 @@ dimescheduler timemarker
 -n Service order status
 -h #32a852
 ```
-
-###
-
-## Removing time markers
-
-🚧 Not available yet
