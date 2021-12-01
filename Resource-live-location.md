@@ -1,3 +1,5 @@
+This endpoint allows you to update the live position of a resource on the map. Specify the resource number and the coordinates and you're a shoe-in.
+
 ## Command 
 
 `resourcelivelocation`
