@@ -1,3 +1,5 @@
+A time marker is used to render the horizontal line at the bottom of the appointment in the planning board.
+
 ## Command 
 
 `timemarker`
