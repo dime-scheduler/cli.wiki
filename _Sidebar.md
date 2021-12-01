@@ -1,4 +1,4 @@
-- [Home](home)
+- [Home](The-Dime.Scheduler-CLI)
 
 - [Installation](Installing-the-CLI)
 
