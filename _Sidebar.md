@@ -12,7 +12,7 @@
   - [Groups](filter-groups)
   - [Values](filter-values)
 
-- Indicators
+- Visual Indicators
   - [Categories](categories)
   - [Time Markers](time-markers)
   - [Pins](pins)
