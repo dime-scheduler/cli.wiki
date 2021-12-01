@@ -1,3 +1,5 @@
+A category is used to render the background of the appointment in the planning board. 
+
 ## Command 
 
 `category`
