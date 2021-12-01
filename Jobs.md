@@ -1,3 +1,7 @@
+A job is a meta entity that holds information about the work that needs to be scheduled. It is essentially the link to the entities in the back-office system such as service orders, jobs, production orders, etc.
+
+In order to schedule any work, a job needs to exist first. Subsequently, tasks can be assigned to the job and the planner will be good to go and plan those work items.
+
 ## Command 
 
 `job`
