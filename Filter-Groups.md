@@ -1,3 +1,5 @@
+Filter groups are categories of filter values. A filter group holds a set of related values that make sense to an organization. Typical filter groups would be skills and regions, but there is no limit to what it means.
+
 ## Command 
 
 `filtergroup`
