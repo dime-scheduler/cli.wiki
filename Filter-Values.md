@@ -1,3 +1,7 @@
+A filter value is simply an entry in the filter group. To add a filter value, simply specify the group and the value and it will be made available in the system. For example, you might add a skill `Dime.Scheduler` to the `Software` group, if that would make any sense.
+
+Note that the resource and task filter system does not work automatically. Using the master data that you've specified here, you need to assign these values to the resources and tasks. Only then will the resource filters component be able to do its matching.
+
 ## Command 
 
 `filtervalue`
