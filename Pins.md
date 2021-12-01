@@ -1,3 +1,5 @@
+A pin is a visual indicator to render the marker's background color of a task on the map.
+
 ## Command 
 
 `pin`
