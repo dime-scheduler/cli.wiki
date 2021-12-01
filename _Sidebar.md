@@ -1,5 +1,8 @@
 - [Home](home)
+
 - [Installation](Installing-the-CLI)
+
+- [Authentication](authentication)
 
 - [Jobs](jobs)
 
