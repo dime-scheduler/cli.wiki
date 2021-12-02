@@ -7,6 +7,10 @@
 - [Jobs](jobs)
 
 - [Tasks](tasks)
+  - [Task Containers](task-container)
+  - [Task Filter Values](task-filter-value)
+  - [Task Locked](task-locked)
+  - [Task URIs](task-uri)
 
 - Filters
   - [Groups](filter-groups)
