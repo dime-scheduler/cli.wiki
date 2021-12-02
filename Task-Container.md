@@ -21,7 +21,6 @@
 
 ```cmd
 dimescheduler taskcontainer
--a
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
