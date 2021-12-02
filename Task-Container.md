@@ -11,9 +11,9 @@
 | Password | The password of the forms account | -p | --password 
 | Action | Append or delete | -a to append / -d to delete | --append or --delete |
 | Source App | The source app | N/A | --sourceapp |
-| Source Type| The source app | N/A | --sourcetype|
-| Job Number  | The source app | N/A | --jobno |
-| Task Number | The source app | N/A | --taskno |
+| Source Type| The source type | N/A | --sourcetype|
+| Job Number  | The job's unique identifier | N/A | --jobno |
+| Task Number | The task's unique identifier | N/A | --taskno |
 | Name | The container name | /NA | --name |
 | Index | The index | /NA | --index |
 
