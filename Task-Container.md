@@ -25,7 +25,7 @@ dimescheduler taskcontainer
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
--a "GUID"
+-a
 --name "Container 1"
 --sourceapp "CLI"
 --sourcetype "CLI"
