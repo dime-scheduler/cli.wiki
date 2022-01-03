@@ -13,13 +13,13 @@
 | Severity | The severity of the message.  | -s | --severity |
 | User | The user to publish the message to | -a | --to |
 
-The severity value expects an integer value: 
-- Verbose (0)
-- Debug (1)
-- Info (2)
-- Warning (3)
-- Error (4)
-- Fatal (5)
+The severity value corresponds to an enum that accepts either value:
+- Verbose, or 0
+- Debug, or 1
+- Info, or 2
+- Warning, or 3
+- Error, or 4
+- Fatal, or 5
 
 ## Example
 
@@ -29,6 +29,6 @@ dimescheduler transientMessage
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
 -m Hello world
--s 4
+-s Info
 -a Admin
 ```
