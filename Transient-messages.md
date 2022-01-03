@@ -28,7 +28,7 @@ dimescheduler transientMessage
 -u https://mydimescheduler.io
 -c myadministrator@mydimescheduler.com
 -p mystrongpassword
--t Hello world
+-m Hello world
 -s 4
 -a Admin
 ```
