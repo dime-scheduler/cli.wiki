@@ -9,17 +9,17 @@
 | Url | The full URI to Dime.Scheduler, e.g. https://www.mydimescheduler.io |-u | --URI |
 | User | The e-mail address of the forms account | -c | --user |
 | Password | The password of the forms account | -p | --password 
-| Text | The name of the pin | -n  |  --name
+| Text | The name of the pin | -m  |  --message
 | Severity | The severity of the message.  | -s | --severity |
 | User | The user to publish the message to | -a | --to |
 
 The severity value expects an integer value: 
-- Verbose (1)
-- Debug (2)
-- Info (3)
-- Warning (4)
-- Error (5)
-- Fatal (6)
+- Verbose (0)
+- Debug (1)
+- Info (2)
+- Warning (3)
+- Error (4)
+- Fatal (5)
 
 ## Example
 
